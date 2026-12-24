@@ -1,5 +1,7 @@
 # csp2022
 
+![GitHub License](https://img.shields.io/github/license/kreier/csp2022)
+
 Small programs written during the AP CSP workshop at Goucher College in Baltimore June 27-30, 2022.
 
 ## RandomStudentGenerator
